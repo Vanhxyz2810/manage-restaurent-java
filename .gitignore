@@ -1,0 +1,27 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Bin directories
+bin/
+*/bin/
+
+# Data files (nếu không muốn commit dữ liệu)
+# *.dat
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
